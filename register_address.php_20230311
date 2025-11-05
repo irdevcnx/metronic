@@ -1,0 +1,53 @@
+<?php include 'header.php';?>
+
+ <!-- ======= Hero Section ======= -->
+  <section id="aboutUs" class="d-flex align-items-center">
+    <div class="container" data-aos="zoom-out" data-aos-delay="100">
+      <div class="row">
+      		<div class="col-md-12 text-center">
+      			<h1>REGISTERED OFFICE</h1>
+      		</div>
+      </div>
+    </div>
+  </section><!-- End Hero -->
+
+  <main id="main">
+
+    <!-- ======= Featured Services Section ======= -->
+    
+    <section id="welcome-text" class="welcome-text">
+      <div class="container" data-aos="fade-up">
+      	<div class="row oneoff">
+			
+			<div class="col-md-6 mt-4 text-justify">
+				<h4>Registered Address:</h4>
+				
+				<p>	Level 5, Block B, Dataran PHB, <br/>
+						Saujana Resort, Section U2, <br/>
+						40150 Shah Alam, Selangor <br/>
+				
+				<p>	<strong>Telephone</strong> : +603 7890 0638<br/>
+					<strong>Fax</strong> : +603 7890 1032</p>
+			</div>
+			<div class="col-md-6 mt-4 text-justify">
+				<h4>Company Secretary</h4>
+					<p><strong>Tan Tong Lang</strong><br/>
+					(SSM PC No. 202208000250)<br/>
+					(MAICSA 7045482)
+					</p>
+					
+					<p><strong>Thien Lee Mee</strong><br/>
+					(SSM PC No. 201908002254)<br/>
+					(LS0010621)
+					</p>
+			</div>
+			
+      	</div>
+      	
+      	
+      	</div>
+    </section>
+
+
+<?php include 'footer.php';?>
+</script>

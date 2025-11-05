@@ -1,0 +1,86 @@
+<?php include 'header.php';?>
+
+ <!-- ======= Hero Section ======= -->
+  <section id="corp" class="d-flex align-items-center">
+    <div class="container" data-aos="zoom-out" data-aos-delay="100">
+      <div class="row">
+      		<div class="col-md-12 text-center">
+      			<h1>Chief Executive Officer&rsquo;s statement</h1>
+      		</div>
+      </div>
+    </div>
+  </section><!-- End Hero -->
+
+  <main id="main">
+
+    <!-- ======= Featured Services Section ======= -->
+    
+    <section id="welcome-text" class="welcome-text">
+      <div class="container" data-aos="fade-up">
+      	<div class="row">
+      		<div class="col-md-12 mb-4 text-justify">
+      			<!-- <h2>Dear Shareholders,
+					On behalf of the Board of Directors
+					of Metronic Global Berhad (&ldquo;MGB&rdquo;
+					or &ldquo;the Company&rdquo;), it is my pleasure
+					to present the Annual Report 2022. </h2> -->
+      		</div>
+			<div class="col-md-12 mt-4 text-justify">
+				
+				<h4>Economic And Industry Overview </h4>
+				<p>We foresee year 2022 as another challenging but also hugely rewarding year for the construction industry. Over the past year, our sector has reached significant recovery from the 2020 recession resulting from the COVID-19 outbreak. On 15 June 2021, the Malaysian Government instigated the National Recovery Plan (&ldquo;NRP&rdquo;), which aims to alleviate the country from the economic fallout brought about by the COVID-19 pandemic. The successful rollout of the country&rsquo;s COVID-19 vaccination programme further expedited the resumption of business activities and economic recovery. </p>
+				
+				<p>Malaysia&rsquo;s Gross Domestic Product (&ldquo;GDP&rdquo;) grew by 3.1% in 2021 from a contraction of 5.6% in the previous year because of the intensive efforts to normalise business operations and public lifestyle<small>(1)</small>. The construction sector displayed a 2.4% growth in Q1 of 2022 - its first positive growth since Q2 of 2021<small>(2)</small>. </p>
+				
+				<p>Nevertheless, the construction industry has also faced a number of headwinds that are expected to persist. These include a worsening labor shortage, hostile cost environment, supply chain disruption, lower outstanding order book, etc. </p>
+
+				
+				<h4>Operating Environment Overview</h4>
+				
+				
+				<p>Similar to most companies, the Group&rsquo;s business operations were affected by the COVID-19 outbreak during the first half of this financial year. Most construction works either halted or limited their operations to restrain the spread of the virus in pursuant to the Movement Control Order (&ldquo;MCO&rdquo;). Even after the MCO was lifted, we continued to encounter disruptions, such as having to abide by stringent standard operating procedures (&ldquo;SOPs&rdquo;) for the health and safety of our construction sites. These obstructions have impeded the progress of our projects as originally and normally envisaged.  Additional costs were incurred whenever a COVID-19 case was detected, as all personnel at our sites had to undergo COVID-19 testing and the entire project site must be sanitized before any work is resumed. </p>
+				
+				<p>We are delighted that for the financial year ended 2022 (&ldquo;FYE 2022&rdquo;), the government has refocused on continuing existing projects and reiterating previously planned infrastructure projects. However, the global inflation and the escalated tensions between Ukraine and Russia have impacted the global supply prices of necessary commodities, such as crude oil, coal, natural gas, aluminum and steel. As a result, project tenders have become trickier as most contracts are typically executed on a fixed price basis. Nonetheless, with the reopening of global borders and the transition towards endemicity, we can foresee a clear path where the Group can proceed in executing backlog projects as well as new projects. </p>
+				
+				<h4>Financial Performance </h4>
+				
+				<p>MGB registered a favourable financial performance in FYE 2022 primarily by regaining momentum in revenue as the country transitions to COVID-19 endemicity. There were also no operational interferences in the second half of FYE 2022. MGB&rsquo;s revenue was increased by RM10.12 million or 34.3% to RM39.59 million from last year&rsquo;s reported revenue of RM29.47 million. The Group&rsquo;s net loss from continuing operations was significantly decreased by RM14.76 million from last year&rsquo;s RM22.12 million to RM7.36 million in FYE 2022. This tremendous improvement is mainly due to a higher revenue coupled with lower expenses as a result of the reversal of impairment losses on assets amounting to RM2.52 million in FYE 2022 as compared to impairment losses on assets amounting to RM8.77 million in the previous financial year. </p>
+				
+				<h4>Outlook</h4>
+				
+				<p>Malaysia&rsquo;s Construction Market is expected to grow at a Compound Annual Growth Rate (&ldquo;CAGR&rdquo;) of approximately 6% during the forecast period of 2022-2027<small>(3)</small>. The projected boom will be driven by improved economic conditions, the government&rsquo;s focus on completing largescale infrastructure projects, and increased investment in energy projects. In September 2021, the government announced its plan to establish the Public Private Partnership (&ldquo;PPP&rdquo;) 3.0 model, a specialized mechanism to fund infrastructure projects in the 12th Malaysia Plan (&ldquo;12MP&rdquo;) between 2021 and 2025. Targeted to capture growth opportunities, this will greatly benefit the construction industry in the future.</p>
+				
+				<p>Observing increased global demand and expenditure in the private sector, Bank Negara Malaysia (&ldquo;BNM&rdquo;) projects Malaysia&rsquo;s GDP to expand between 5.3% and 6.3% 2022<small>(4)</small>. After movement restrictions were eased in Malaysia in April 2022, economic recovery is expected to accelerate as all sectors are now permitted to recommence full operations. </p>
+				
+				<p>Additionally, mega projects, such as the Mass Rapid Transit (&ldquo;MRT&rdquo;) Sungai Buloh-Serdang-Putrajaya (&ldquo;SPP&rdquo;) Line (&ldquo;MRT2&rdquo;), can be constructed in full swing to meet the target completion date by end of the year. The East Coast Rail Link (&ldquo;ECL&rdquo;) project, which has been delayed due to the lockdown, has now been resumed. We are optimistic that our proven and reliable track record in rail and other construction projects proves that we can attain future prospective projects, including the Johor Bahru - Singapore Rapid Transit System (&ldquo;RTS&rdquo;) and the Mass Rapid Transit 3 (&ldquo;MRT3&rdquo;).</p>
+				
+				<p>As part of our earning diversification strategy, we have ventured into the Solar Energy Business (&ldquo;SEB&rdquo;). With this approach, the Group can create new revenue streams that will produce prolonged, consistent and stable cash flows. This will expand our earnings feasibility, allowing us to eventually provide returns to our shareholders.</p>
+
+				<p>The Group will also continue to apply different measures that will enhance our operational efficiency and effective cost management in order to improve our performance. </p>
+
+				<h4>Appreciation and Acknowledgement </h4>
+				
+				<p>I would like to take this opportunity to express my sincerest gratitude to the management team and the entire group for their unwavering commitment and enthusiasm towards MGB&rsquo;s growth.  </p>
+				
+				<p>To my fellow Board members, I give you my cordial appreciation for being a great pleasure to work with, especially during these unprecedented times. </p>
+				
+				<p>We would like to express our sincere gratitude to our former Chairman, Y.Bhg Tan Sri Dato&rsquo; Sri Appandi Bin Ali and Deputy Chairman, Datuk Seri Tan Chun Hwa for their guidance and thoughtful leadership which were indeed very valuable and immensely benefited the company. </p>
+				
+				<p>My appreciation also goes to the shareholders, customers, suppliers, business associates, financial institutions, consultancies and other stakeholders for your loyal and continued support. </p>
+	
+					<p style="color:#ED8123;margin-top:30px;""><small>(1)</small> <span style="font-size:14px;"">Bank Negara Malaysia (2022) Quarterly Bulletin VOL.36 No.4 </span></p>
+					<p style="color:#ED8123;"><small>(2)</small> <span style="font-size:14px;">Bank Negara Malaysia (2022) Quarterly Bulletin VOL.37 No.2</span> </p>
+					<p style="color:#ED8123;"><small>(3)</small> <span style="font-size:14px;">https://www.mordorintelligence.com/industry-reports/malaysia-construction-market</span></p>
+					<p style="color:#ED8123;"><small>(4)</small> <span style="font-size:14px;">Bank Negara Malaysia (2022) Economic and Monetary Review 2021</span></p>
+					
+				</ol>
+				
+			</div>      	
+      	</div>
+      	
+      	</div>
+    </section>
+
+
+<?php include 'footer.php';?>
+</script>
