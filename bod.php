@@ -324,53 +324,34 @@
 
 					<article class="col-sm-6 mb-5 profile text-justify">
 						<div class="profile-content">
-							<h4>Muhammad Faliq Bin Mohd Redzuan</h4>
+							<h4>Wong Khee Loong</h4>
 							<p class="lead position">
-								Malaysian, Male, Aged 38 years <br />Independent Non-Executive
-								Director
+								Malaysian, Male, Aged 40 years <br />Executive Director
 							</p>
-							<p>Muhammad Faliq Bin Mohd Redzuan was appointed to the Board of MGB as
-							Independent Non-Executive Director on 6 September 2018.</p>
-							<p>Encik Muhammad Faliq Bin Mohd Redzuan started his career as an
-								IT support System administrator in South Melbourne, Victoria,
-								Australia. He was responsible for supporting hardware and
-								software related issues within the company to ensure high level
-								of availability of supported business applications.</p>
+							<p>Mr. Wong Khee Loong has over 18 years of experience in the
+banking and financial services industry, with extensive expertise in
+consumer banking, mortgage and loan financing, sales leadership,
+and business development.</p>
+							<p>He was serving as a Senior Sales Consultant with AmBank Group
+Berhad, where he was responsible for driving revenue growth across
+multiple financial products including property loans, personal loans,
+credit cards, and insurance solutions. He actively manages key
+stakeholder relationships with developers, agencies, lawyers, and
+valuers.</p>
 
 							<p>
-								In 2010, he joined Gagnar Solutions Sdn Bhd, an Information
-								Technology company which holds licenses with Adobe, Autocat and
-								HP to distribute their products. He assisted and managed in
-								implementing a number of projects with various government
-								agencies and local schools and universities throughout the
-								country. He was responsible for developing markets in Malaysia
-								in respect of Process Controls and Safety Instrument Systems. <span
+								Prior to joining AmBank, Mr. Wong spent five years with CIMB Bank
+Berhad as an Assistant Sales Manager, overseeing sales
+performance, customer relationship management, and end-to-end
+loan processing to execution and drawdown. <span
 									id="dots6">...</span>
 							</p>
 
 							<div class="moretext6">
-								<p>In 2013, he joined Seahorse Platforms Asia Sdn Bhd as a
-									planning manager in the engineering, procurement and
-									construction sectors of the Proprietary Seahorse Lightweight
-									Platform Technology for the Tembikai Field Development project.
-									Currently he is involved in the construction industry with
-									Gagnar Contracting Sdn Bhd.</p>
-
-								<p>He oversaw the supply of raw construction materials to
-									Concrete Batching Plants and the Sungei Besi - Ulu Kelang
-									elevated expressway (SUKe) highway project in Kuala Lumpur. He
-									has forged extensive partnerships with various suppliers
-									throughout the country to supply construction related products
-									such as soil, sand and rocks.</p>
-
-
-								<p>He does not hold any directorship in other public companies.</p>
-
-								<p>He has no family relationship with any of the Directors and/
-									or major shareholders of the Company and its subsidiaries. He
-									does not have any conflict of interest with the Company and has
-									not been convicted for any offences within the past five (5)
-									years, other than traffic offences, if any.</p>
+								<p>Earlier in his career, he held the role of Sales Manager at Citigroup
+Berhad for seven years, where he led and supervised a sales team,
+drove productivity improvements, and conducted coaching and
+training to enhance team performance and compliance standards.</p>
 							</div>
 							<span class="buttonmore moreless-button6" href="#">Read more</span>
 

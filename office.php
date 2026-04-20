@@ -23,8 +23,10 @@
 				<p><strong>METRONIC ENGINEERING SDN BHD <small>198401012848 (125404-M)</small></strong></p>
 				<p><strong>(A subsidiary company of METRONIC GLOBAL BERHAD<br/> <small>200301029648 (632068-V)</small> )</strong></p>
 				
-				<p>No.2, Jalan Astaka U8/83,<br/> Seksyen U8, Bukit Jelutong,<br/>
-				40150 Shah Alam,<br/> Selangor Darul Ehsan.</p>
+				<p>Lot 4220, Persimpangan Jalan Batu Arang/Lebuhraya PLUS,<br/>
+48000  Rawang<br/>
+Selangor<br/>
+Malaysia</p>
 				
 				<p>	<strong>Telephone</strong> : +603-7847 2111<br/>
 					<strong>Fax</strong> : +603-7847 5111<br/>

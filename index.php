@@ -949,10 +949,10 @@
           	<table class="contactUsTable">
           		<td><img alt="" src="images/icon/icon_location.png"></td>
           		<td>Metronic Global Berhad <br/><small>200301029648 (632068-V)</small><br/>
-					No.2, Jalan Astaka U8/83,<br/>
-					Seksyen U8, Bukit Jelutong,<br/>
-					40150 Shah Alam,<br/>
-					Selangor
+						Lot 4220, Persimpangan Jalan Batu Arang/Lebuhraya PLUS,<br/>
+48000  Rawang<br/>
+Selangor<br/>
+Malaysia
           		</td>
           	</table>
           	</div>
